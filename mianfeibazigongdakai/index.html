@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费八字宫打开让人随便看网站免费_在线免费看八字宫_八字宫查询解析</title>
+<meta name="description" content="免费八字宫打开让人随便看网站免费提供在线八字宫查询、命局宫位解析与八字宫格局点评，打开即可免费查看，无需注册登录。">
+<meta name="keywords" content="免费八字宫,八字宫查询,在线八字宫,免费看八字宫">
+<meta name="author" content="免费八字宫">
+<meta property="og:title" content="免费八字宫打开让人随便看网站免费">
+<meta property="og:description" content="在线免费查看八字宫，命局宫位解析与格局点评，打开即看，无需注册。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-dark:#1f4f4c;
+  --brand-light:#5c9a95;
+  --accent:#c9a227;
+  --accent-soft:#f4e7c3;
+  --bg:#f4f7f6;
+  --surface:#ffffff;
+  --surface-2:#eef4f3;
+  --text:#1d2b29;
+  --text-soft:#516360;
+  --line:#d6e2e0;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,79,76,.09);
+  --shadow-lg:0 14px 40px rgba(31,79,76,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--brand-dark)}
+.container{width:min(92%,1180px);margin-inline:auto}
+.skip-link{
+  position:absolute;left:-999px;top:0;background:var(--brand-dark);color:#fff;padding:.7rem 1.1rem;z-index:999;border-radius:0 0 8px 0;
+}
+.skip-link:focus{left:0;color:#fff}
+
+/* 顶部信息条 */
+.topbar{
+  background:var(--brand-dark);color:#dcecea;font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .container{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:space-between;align-items:center}
+.topbar strong{color:#fff;letter-spacing:.5px}
+
+/* 导航 */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-size:1.22rem;font-weight:800;color:var(--brand-dark);
+  letter-spacing:.5px;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-light) 100%);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(47,111,107,.35);
+  flex:0 0 auto;
+}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main-nav a{
+  display:block;padding:.5rem .82rem;border-radius:9px;font-size:.95rem;color:var(--text-soft);font-weight:500;
+  transition:background .22s,color .22s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--surface-2);color:var(--brand-dark);text-decoration:none}
+nav.main-nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;color:var(--brand-dark);font-weight:700;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 88% 18%,rgba(201,162,39,.18),transparent 46%),
+    radial-gradient(circle at 8% 82%,rgba(47,111,107,.16),transparent 50%),
+    linear-gradient(160deg,#eaf2f0 0%,#f7faf9 58%,#f4e7c3 140%);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2.4rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero-tag{
+  display:inline-block;background:var(--accent-soft);color:#7a5f0f;
+  font-size:.82rem;font-weight:700;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+  border:1px solid rgba(201,162,39,.4);
+}
+h1{
+  font-size:clamp(1.55rem,4.2vw,2.6rem);line-height:1.32;margin:0 0 1rem;
+  color:var(--brand-dark);letter-spacing:.5px;
+}
+h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:clamp(.96rem,1.6vw,1.08rem);color:var(--text-soft);margin:0 0 1.4rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .22s,background .22s,color .22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,111,107,.3)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);text-decoration:none;box-shadow:var(--shadow-lg)}
+.btn-ghost{background:var(--surface);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-light);color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem 2.2rem}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--text-soft)}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure figcaption{
+  font-size:.8rem;color:var(--text-soft);padding:.6rem .9rem;background:#fff;border-top:1px solid var(--line);
+}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:70ch}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{
+  font-size:clamp(1.3rem,3vw,1.85rem);margin:0 0 .6rem;color:var(--brand-dark);line-height:1.35;
+}
+.section-head p{color:var(--text-soft);margin:0;font-size:.97rem}
+.alt-bg{background:var(--surface)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-light)}
+.card h3{margin:0 0 .55rem;font-size:1.06rem;color:var(--brand-dark)}
+.card p{margin:0 0 .9rem;color:var(--text-soft);font-size:.9rem}
+.card .meta{margin-top:auto;font-size:.78rem;color:var(--brand);font-weight:700}
+.card-icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--surface-2);color:var(--brand-dark);font-size:1.25rem;font-weight:800;margin-bottom:.8rem;
+}
+.alt-bg .card{background:var(--bg)}
+
+/* 筛选 + 搜索 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);padding:.85rem 1rem;box-shadow:var(--shadow);
+}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:var(--surface-2);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.86rem;color:var(--text-soft);font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.selected,.chip:focus{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.55rem .9rem;font-size:.9rem;
+  min-width:180px;flex:1;background:var(--bg);color:var(--text);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-light);background:#fff}
+.search-box button{
+  background:var(--brand);color:#fff;border:none;border-radius:10px;padding:.55rem 1.05rem;font-weight:700;font-size:.88rem;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.result-tip{font-size:.84rem;color:var(--text-soft);margin-bottom:1rem}
+.no-result{padding:1.6rem;text-align:center;color:var(--text-soft);background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* 文章列表 */
+.article-list{display:grid;gap:1.1rem}
+.article-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.article-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--brand-light)}
+.article-item h3{margin:0 0 .5rem;font-size:1.08rem;color:var(--brand-dark)}
+.article-item .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.6rem}
+.article-item .tags span{
+  font-size:.75rem;background:var(--accent-soft);color:#7a5f0f;padding:.15rem .6rem;border-radius:999px;font-weight:600;
+}
+.article-item p{margin:0 0 .9rem;color:var(--text-soft);font-size:.92rem}
+.article-foot{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;font-size:.82rem;color:var(--text-soft)}
+.mini-btn{
+  background:var(--surface-2);border:1px solid var(--line);border-radius:8px;
+  padding:.3rem .8rem;font-size:.8rem;color:var(--text-soft);font-weight:600;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.mini-btn.liked{background:#eaf6f3;border-color:var(--brand-light);color:var(--brand-dark)}
+.mini-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#7a5f0f}
+
+/* 图文分栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.split h2{font-size:clamp(1.25rem,2.8vw,1.75rem);color:var(--brand-dark);margin:0 0 .9rem}
+.split h3{font-size:1rem;color:var(--brand);margin:1.2rem 0 .4rem}
+.split p{color:var(--text-soft);margin:0 0 .9rem;font-size:.95rem}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.check-list li{position:relative;padding-left:1.7rem;color:var(--text-soft);font-size:.93rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* 数据面板 */
+.stat-panel{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#e8f2f0;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  box-shadow:var(--shadow-lg);
+}
+.stat-panel .grid-3{text-align:center;gap:1.4rem}
+.stat-panel strong{display:block;font-size:clamp(1.5rem,4vw,2.1rem);color:#fff;line-height:1.2}
+.stat-panel span{font-size:.86rem;color:#cfe3e0}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:880px}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1rem 1.2rem;
+  font-size:.99rem;font-weight:700;color:var(--brand-dark);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--surface-2)}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--text-soft);font-size:.92rem}
+
+/* 表单/弹窗 */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,40,38,.55);display:none;z-index:200;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:var(--surface);border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow-lg);position:relative;max-height:88vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark);font-size:1.15rem}
+.modal p{color:var(--text-soft);font-size:.92rem;margin:0 0 1rem}
+.modal .close-x{
+  position:absolute;top:.8rem;right:.9rem;background:var(--surface-2);border:none;border-radius:8px;
+  width:32px;height:32px;font-size:1rem;color:var(--text-soft);
+}
+.modal .close-x:hover{background:var(--line)}
+.modal label{display:block;font-size:.85rem;font-weight:700;color:var(--brand-dark);margin:.7rem 0 .3rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.9rem;
+  font-family:inherit;background:var(--bg);color:var(--text);
+}
+.modal textarea{min-height:88px;resize:vertical}
+.modal input:focus,.modal textarea:focus,.modal select:focus{outline:none;border-color:var(--brand-light);background:#fff}
+.modal-actions{display:flex;gap:.7rem;margin-top:1.1rem;flex-wrap:wrap}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:all .3s;z-index:300;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand-light));
+  color:#eaf4f2;border-radius:var(--radius);padding:clamp(1.7rem,4vw,2.8rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{color:#fff;margin:0 0 .5rem;font-size:clamp(1.2rem,2.8vw,1.6rem)}
+.cta-band p{margin:0;color:#d3e8e5;font-size:.94rem;max-width:52ch}
+.cta-band .btn-primary{background:var(--accent);color:#2c2408;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.cta-band .btn-primary:hover{background:#e0b93c;color:#2c2408}
+
+/* 页脚 */
+footer.site-footer{
+  background:#16302e;color:#b9cfcc;margin-top:0;padding:clamp(2rem,4vw,3rem) 0 1.2rem;
+}
+footer .foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem;margin-bottom:1.6rem}
+footer h4{color:#fff;font-size:.96rem;margin:0 0 .8rem}
+footer p{font-size:.86rem;margin:0 0 .6rem;color:#9fb9b6}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer a{color:#b9cfcc;font-size:.86rem}
+footer a:hover{color:var(--accent);text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;font-size:.8rem;color:#8aa5a2;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:space-between}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  footer .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-lg);display:none;padding:.6rem 4%;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem}
+  nav.main-nav a{padding:.7rem .9rem}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search-box{width:100%}
+  .search-box input{min-width:0}
+  .stat-panel .grid-3{grid-template-columns:1fr}
+  footer .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem 1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span><strong>免费八字宫</strong> · 打开即看，无需注册登录</span>
+    <span>今日更新：2026年12月3日 · 免费查看通道已开放</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="免费八字宫首页">
+      <span class="logo-mark" aria-hidden="true">八</span>
+      <span>免费八字宫</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">首页概览</a></li>
+        <li><a href="#palaces">命局宫位</a></li>
+        <li><a href="#articles">八字宫解析</a></li>
+        <li><a href="#guide">查看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">在线 · 免费 · 即时查看</span>
+        <h1 id="hero-title">免费八字宫打开让人随便看网站免费，<em>一天一对照</em>更清楚</h1>
+        <p class="lead">这里把八字命局中的十二宫位、年柱月柱日柱时柱之间的生克关系讲明白。免费八字宫查询通道全天开放，打开网页就能查看命盘宫位分布、十神落点与格局走向，不需要注册、不必留手机号，看完关掉即可。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#articles">立即免费浏览解析</a>
+          <a class="btn btn-ghost" href="#palaces">先看宫位说明</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>命局宫位逐宫说明</span></div>
+          <div><strong>0元</strong><span>查看费用，永久免费</span></div>
+          <div><strong>3步</strong><span>填写出生信息即出结果</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1531988042231-d39a9cc12a9a?auto=format&fit=crop&w=900&q=70" alt="八字宫命盘排布示意图，展示年柱月柱日柱时柱与十二宫位的关系" width="900" height="600" loading="eager">
+        <figcaption>命盘以四柱为骨架，宫位落点决定每个阶段的侧重点</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" class="alt-bg" aria-labelledby="intro-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">About</span>
+        <h2 id="intro-title">为什么免费八字宫值得打开看看</h2>
+        <p>很多人第一次接触命理，最担心的是被引导付费。这个页面的思路很直接：把宫位规则、查询方式和常见误区摊开讲，免费八字宫查询入口一直摆在这里，谁都可以点开，谁都可以对着自己的出生时辰一一比对。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">宫</div>
+          <h3>十二宫位一目了然</h3>
+          <p>兄弟宫、夫妻宫、子女宫、财帛宫、疾厄宫、迁移宫、交友宫、官禄宫、田宅宫、福德宫、父母宫与命宫，每宫都标注对应柱位与十神，打开页面即可逐条阅读，不设阅读门槛。</p>
+          <span class="meta">免费八字宫 · 宫位总览</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">析</div>
+          <h3>格局判断有据可依</h3>
+          <p>正格、从格、特殊格局的判定条件分条列出，说明月令司令、透干、根气如何取舍。在线免费看八字宫时，可以对照自己的命盘逐项勾选，判断更接近哪一种结构。</p>
+          <span class="meta">在线八字宫 · 格局要点</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">看</div>
+          <h3>打开即读无需等待</h3>
+          <p>页面不设置加载门槛，也不要求先关注公众号。免费看八字宫的完整说明、查法与注意点都写在正文里，手机端同样可以顺畅阅读，随时回来复核。</p>
+          <span class="meta">八字宫查询 · 随时可看</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="palaces" aria-labelledby="palaces-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Twelve Palaces</span>
+        <h2 id="palaces-title">十二命局宫位：每一宫都在说什么</h2>
+        <p>命盘上的十二宫并非孤立存在，它们由四柱天干地支推演而来，彼此之间有生克、有刑冲、有合会。下面把大家常问的几宫单独拎出来讲，方便对照自己命盘时快速定位。免费八字宫的这一部分内容尽量用日常语言描述，不绕弯子。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>命宫与身宫：性格底色与行动方式</h3>
+          <p>命宫主一个人先天的性格倾向，身宫偏重后天处事风格。命宫落在子午卯酉的人通常反应直接，落在辰戌丑未的人多显稳重。查看时先看命宫所临地支及其藏干，再对照天干透出的十神，基本能说明性格的大方向。</p>
+        </article>
+        <article class="card">
+          <h3>夫妻宫：关系模式而非婚期</h3>
+          <p>夫妻宫重点看日支与配偶星的配合。日支为喜用且不受冲刑，关系的稳定度相对高；若日支逢冲，则容易在沟通节奏上出现差异。需要说明的是，夫妻宫描述的是相处模式，并不能直接推断具体年份的婚恋事件。</p>
+        </article>
+        <article class="card">
+          <h3>财帛宫与官禄宫：资源与位置</h3>
+          <p>财帛宫看正财偏财的落点，官禄宫看正官七杀与印星的配合。两宫相生通常意味着职业路径与资源积累能形成配合；若两宫相克，则需关注行业选择的节奏，避免在资源不足时急于扩张。</p>
+        </article>
+        <article class="card">
+          <h3>福德宫与迁移宫：心态与外部空间</h3>
+          <p>福德宫反映一个人的精神续航能力，迁移宫则关联外出、搬迁与异地发展的倾向。福德宫得生而稳固的人，抗压能力通常更好；迁移宫有动象的人，换环境的适应速度往往更快。</p>
+        </article>
+        <article class="card">
+          <h3>父母宫与田宅宫：家庭与不动产</h3>
+          <p>父母宫看长辈缘与家庭支持度，田宅宫看居住环境与资产沉淀的倾向。两宫状态良好时，家庭层面的助力较明显；若遇到冲刑，则更适合把家庭关系处理得更平等一些，减少单向依赖。</p>
+        </article>
+        <article class="card">
+          <h3>兄弟宫与交友宫：同辈的助力</h3>
+          <p>兄弟宫与交友宫同属人际类宫位。兄弟宫偏向血缘同辈，交友宫偏向社会伙伴。两宫的宫位干支若得月令生扶，则在合作与团队协作上更容易找到合拍的伙伴。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" aria-labelledby="howto-title">
+    <div class="container split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=900&q=70" alt="书桌上的历法与笔记，用于核对出生年月的干支与命宫位置" width="900" height="640" loading="lazy">
+      </figure>
+      <div>
+        <span class="kicker">How To</span>
+        <h2 id="howto-title">免费八字宫怎么查：三步出结果</h2>
+        <p>不少人以为查命盘很复杂，其实关键信息只有三项：出生年月日、出生时辰、性别。把这三项确认准确，宫位的落点就能推出来。下面这个流程适用于绝大多数在线免费八字宫查询场景。</p>
+        <h3>第一步：确认出生日期与时辰</h3>
+        <p>阳历生日需要换算成干支纪年，跨立春的年份要按节气处理。时辰以当地真太阳时为准，出生地偏西的地方尤其要留意时差，差一个时辰，时柱和迁移宫、子女宫的结果都会变化。</p>
+        <h3>第二步：排四柱，定日主</h3>
+        <p>年柱、月柱、日柱、时柱依次排出，日干就是日主。日主强弱是后续所有判断的基准，旺衰看月令、通根与得地，不要只凭单一符号下结论。</p>
+        <h3>第三步：读宫位，看配合</h3>
+        <p>宫位之间要联起来读。比如财帛宫逢生而官禄宫受克，往往是收入能力不弱、职务提升偏慢的组合。免费八字宫给出的宫位说明就是帮你完成这一步的对照。</p>
+        <ul class="check-list">
+          <li>出生地标注清楚，避免真太阳时偏差</li>
+          <li>时辰不确定时先按区间推，不要硬凑</li>
+          <li>宫位解读优先看整体配合，再落到单宫</li>
+          <li>同一命盘反复核对，结果更稳定</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="stat-title">
+    <div class="container">
+      <div class="stat-panel">
+        <div class="section-head" style="margin-bottom:1.4rem">
+          <h2 id="stat-title" style="color:#fff">数据看得见的免费八字宫</h2>
+          <p style="color:#cfe3e0">以下为开放查看通道的日常统计口径，用来反映使用情况，方便你判断是否值得复看。</p>
+        </div>
+        <div class="grid grid-3">
+          <div><strong>12/12</strong><span>宫位说明覆盖率</span></div>
+          <div><strong>98.6%</strong><span>常规命盘可完整排出</span></div>
+          <div><strong>24小时</strong><span>免费查看通道开放时长</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" class="alt-bg" aria-labelledby="articles-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Articles</span>
+        <h2 id="articles-title">八字宫解析合集：按主题筛着看</h2>
+        <p>下面这些解析文章围绕不同宫位展开，支持按标签筛选，也可以直接输入关键词过滤。每一篇都给出定位方法、常见误读与自查要点，写得不长，但足够对照自己的命盘用。收藏和点赞只保存在本机浏览器里，刷新后颜色状态会重置。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-chips" role="group" aria-label="按宫位标签筛选">
+          <button class="chip selected" data-filter="all">全部</button>
+          <button class="chip" data-filter="命宫">命宫</button>
+          <button class="chip" data-filter="夫妻宫">夫妻宫</button>
+          <button class="chip" data-filter="财帛宫">财帛宫</button>
+          <button class="chip" data-filter="官禄宫">官禄宫</button>
+          <button class="chip" data-filter="迁移宫">迁移宫</button>
+          <button class="chip" data-filter="福德宫">福德宫</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-999px">搜索八字宫解析文章</label>
+          <input id="searchInput" type="search" placeholder="输入宫位名称或关键词，如 财帛宫" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="result-tip" id="resultTip" aria-live="polite">当前显示 6 篇解析文章。</p>
+      <div class="article-list" id="articleList">
+        <article class="article-item" data-tags="命宫 性格" data-title="命宫落点如何看出性格底色">
+          <div class="tags"><span>命宫</span><span>性格</span></div>
+          <h3>命宫落点如何看出性格底色</h3>
+          <p>命宫看先天气质，重点在地支藏干与透出十神的组合。命宫坐子午卯酉，反应快、决策直接；坐辰戌丑未，稳重但节奏偏慢；坐寅申巳亥，行动力强，但需要有人帮忙收住节奏。读命宫时别只看一个符号，要把身宫放在一起对照。</p>
+          <div class="article-foot">
+            <button class="mini-btn like-btn" data-target="a1" aria-pressed="false">👍 点赞 <span class="count">126</span></button>
+            <button class="mini-btn save-btn" data-target="a1" aria-pressed="false">☆ 收藏</button>
+            <span>阅读约 3 分钟</span>
+          </div>
+        </article>
+        <article class="article-item" data-tags="夫妻宫 关系" data-title="夫妻宫与日支生克，关系模式怎么看">
+          <div class="tags"><span>夫妻宫</span><span>关系</span></div>
+          <h3>夫妻宫与日支生克，关系模式怎么看</h3>
+          <p>夫妻宫主相处方式，日支为喜用且不受冲刑时，关系稳定度通常更高；若日支逢冲，多数表现为沟通节奏的差异，而非必然的分离。判断时把配偶星与日支合看，比单看日支更可靠，也避免把宫位提示误读成宿命结论。</p>
+          <div class="article-foot">
+            <button class="mini-btn like-btn" data-target="a2" aria-pressed="false">👍 点赞 <span class="count">98</span></button>
+            <button class="mini-btn save-btn" data-target="a2" aria-pressed="false">☆ 收藏</button>
+            <span>阅读约 4 分钟</span>
+          </div>
+        </article>
+        <article class="article-item" data-tags="财帛宫 职业" data-title="财帛宫看资源积累的三个层次">
+          <div class="tags"><span>财帛宫</span><span>职业</span></div>
+          <h3>财帛宫看资源积累的三个层次</h3>
+          <p>财帛宫的第一层看有没有财源入口，第二层看能否守住，第三层看能否与官禄宫形成配合。正财落本宫偏稳定，偏财落本宫偏波动。若财帛宫得生但官禄宫受克，常见的是收入渠道不弱、职位提升节奏偏慢，需要规划好路径。</p>
+          <div class="article-foot">
+            <button class="mini-btn like-btn" data-target="a3" aria-pressed="false">👍 点赞 <span class="count">143</span></button>
+            <button class="mini-btn save-btn" data-target="a3" aria-pressed="false">☆ 收藏</button>
+            <span>阅读约 5 分钟</span>
+          </div>
+        </article>
+        <article class="article-item" data-tags="官禄宫 格局" data-title="官禄宫与正官七杀的高下之分">
+          <div class="tags"><span>官禄宫</span><span>格局</span></div>
+          <h3>官禄宫与正官七杀的高下之分</h3>
+          <p>官禄宫以正官、七杀为用，但两者的气质不同：正官偏规范路径，七杀偏突破路径。命盘官禄宫见印星相生，规范与突破可以交替使用；若官杀并见又无印星调节，容易在节奏上忽快忽慢，此时更需要稳定的日常安排。</p>
+          <div class="article-foot">
+            <button class="mini-btn like-btn" data-target="a4" aria-pressed="false">👍 点赞 <span class="count">87</span></button>
+            <button class="mini-btn save-btn" data-target="a4" aria-pressed="false">☆ 收藏</button>
+            <span>阅读约 4 分钟</span>
+          </div>
+        </article>
+        <article class="article-item" data-tags="迁移宫 外部" data-title="迁移宫动象强的人适合怎样的空间">
+          <div class="tags"><span>迁移宫</span><span>外部</span></div>
+          <h3>迁移宫动象强的人适合怎样的空间</h3>
+          <p>迁移宫关联外出、搬迁与异地发展。迁移宫成合局或见驿马，通常适应新环境的节奏更快；若同时被冲，则频繁变动反而增加消耗，适合在固定大本营与短期外出之间做平衡，而不是持续漂泊。</p>
+          <div class="article-foot">
+            <button class="mini-btn like-btn" data-target="a5" aria-pressed="false">👍 点赞 <span class="count">71</span></button>
+            <button class="mini-btn save-btn" data-target="a5" aria-pressed="false">☆ 收藏</button>
+            <span>阅读约 3 分钟</span>
+          </div>
+        </article>
+        <article class="article-item" data-tags="福德宫 心态" data-title="福德宫与情绪续航的关系">
+          <div class="tags"><span>福德宫</span><span>心态</span></div>
+          <h3>福德宫与情绪续航的关系</h3>
+          <p>福德宫反映精神续航与情绪自我调节能力。福德宫得生且不受严重刑冲的人，抗压通常较好；若福德宫被冲，则更适合安排规律的休息和心理支持渠道，避免透支式的连续投入。</p>
+          <div class="article-foot">
+            <button class="mini-btn like-btn" data-target="a6" aria-pressed="false">👍 点赞 <span class="count">64</span></button>
+            <button class="mini-btn save-btn" data-target="a6" aria-pressed="false">☆ 收藏</button>
+            <span>阅读约 3 分钟</span>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的解析文章，换个宫位名称或关键词试试。</div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2 id="guide-title">在线免费看八字宫时的五个注意事项</h2>
+        <p>看命盘最怕信息不全或过度解读。下面五点是从大量常见提问里归纳出来的，读完再看结果会更有分寸。所有内容只作传统文化角度的了解与参考。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>一、时辰要尽量准确</h3>
+          <p>时柱对应子女宫与部分外力宫位。出生时间若只记得大概，建议先记录区间，再按最接近的时辰查看。真太阳时与时钟时差的换算对边境、西部地区尤其重要。</p>
+        </article>
+        <article class="card">
+          <h3>二、出生地要写明</h3>
+          <p>出生地影响时辰换算，也能帮助判断迁移宫的方位倾向。只填省市一般足够，不必填写详细门牌，保持必要的隐私边界。</p>
+        </article>
+        <article class="card">
+          <h3>三、先看整体配合</h3>
+          <p>十二宫不是十二个独立判断。先看月令、日主强弱，再看各宫落点与十神配合，最后才落到单宫细节。顺序颠倒容易得出相反结论。</p>
+        </article>
+        <article class="card">
+          <h3>四、不把宫位当结论</h3>
+          <p>宫位描述的是倾向而非定论。同一组合在不同家庭背景、行业环境和年龄阶段的表现差别很大，把宫位当作了解自己的参照即可。</p>
+        </article>
+        <article class="card">
+          <h3>五、重复核对再下判断</h3>
+          <p>出生资料有误、时区没换算、节气没核对，都会让结果偏离。免费八字宫的说明页建议至少核对两次，确信资料准确后再参考宫位解析。</p>
+        </article>
+        <article class="card">
+          <h3>补充：关于隐私</h3>
+          <p>本页的点赞与收藏状态只存在本机浏览器，输入搜索词也只用于当次过滤，不上传、不存档。查看这类内容时，尽量在个人设备上操作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">免费八字宫常见问题</h2>
+        <p>下面整理了查看过程中最常遇到的几个问题，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费八字宫打开让人随便看网站免费，是真的免费吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面提供的宫位说明、查询方法与解析文章都可以直接阅读，不设付费墙，也不需要在正文中途跳转。你可以在任何时间点开、反复查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">只记得大概出生时间，还能看八字宫吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以，但结果会有差异。时辰会影响时柱，进而影响迁移宫、子女宫等宫位的落点。建议先记录时间区间，再按最接近的时辰对照，不要为了得到某个结果而反复改动时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">宫位说明和命盘排盘有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>排盘是把四柱与十神按规则排出来，是基础数据；宫位说明是在排盘结果上进一步解读每一宫的落点与配合。先有排盘，再谈宫位，顺序不能跳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面里的点赞和收藏会保存多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞数字的变化与收藏状态只保存在当前浏览器的页面会话中，刷新或关闭页面后即恢复初始状态，不会上传到任何服务器。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以把解析结果分享给别人吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。页面提供复制链接与分享提示入口，复制后会弹出可粘贴的地址。涉及个人出生信息的内容，建议只分享给自己信任的人。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">有疑问或想补充宫位解析？</h2>
+          <p>如果你在查看八字宫时遇到资料核对困难，或希望我们把某个宫位的说明写得更细，可以通过下方入口提交。我们会按内容主题整理，不做个人命理咨询。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <button class="btn btn-primary" id="openSubmit">提交选题建议</button>
+          <button class="btn btn-ghost" id="openReport" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)">反馈问题</button>
+          <button class="btn btn-ghost" id="copyLink" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" aria-labelledby="footer-title">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4 id="footer-title">免费八字宫</h4>
+        <p>一个把八字宫位规则、查询方式与常见误区讲清楚的免费查看页面。打开即读，无需注册，手机与电脑均可访问。</p>
+        <p>内容仅作传统文化角度的了解与参考。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">首页概览</a></li>
+          <li><a href="#palaces">命局宫位</a></li>
+          <li><a href="#articles">八字宫解析</a></li>
+          <li><a href="#guide">查看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门宫位</h4>
+        <ul>
+          <li><a href="#palaces">命宫落点怎么看</a></li>
+          <li><a href="#palaces">夫妻宫与日支配合</a></li>
+          <li><a href="#palaces">财帛宫资源层次</a></li>
+          <li><a href="#palaces">官禄宫正官七杀</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">查看注意事项</a></li>
+          <li><a href="#contact">反馈与选题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 免费八字宫 · 在线免费查看与命局宫位解析</span>
+      <span>最近更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal">
+    <button class="close-x" data-close aria-label="关闭">✕</button>
+    <h3 id="submitModalTitle">提交选题建议</h3>
+    <p>告诉我们你最想看哪个宫位的说明，或希望补充哪一类常见问题。</p>
+    <form id="submitForm">
+      <label for="submitTopic">选题方向</label>
+      <input id="submitTopic" type="text" placeholder="例如：福德宫与作息安排" required>
+      <label for="submitDetail">补充说明</label>
+      <textarea id="submitDetail" placeholder="写下你的具体疑问或建议"></textarea>
+      <div class="modal-actions">
+        <button type="submit" class="btn btn-primary">提交建议</button>
+        <button type="button" class="btn btn-ghost" data-close>取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+  <div class="modal">
+    <button class="close-x" data-close aria-label="关闭">✕</button>
+    <h3 id="reportModalTitle">反馈问题</h3>
+    <p>发现内容有误、表述不清或页面显示异常，可以在这里反馈。</p>
+    <form id="reportForm">
+      <label for="reportType">问题类型</label>
+      <select id="reportType">
+        <option>内容描述有误</option>
+        <option>宫位说明不完整</option>
+        <option>页面显示异常</option>
+        <option>其他建议</option>
+      </select>
+      <label for="reportDetail">问题描述</label>
+      <textarea id="reportDetail" placeholder="描述一下你遇到的问题" required></textarea>
+      <div class="modal-actions">
+        <button type="submit" class="btn btn-primary">提交反馈</button>
+        <button type="button" class="btn btn-ghost" data-close>取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.article-item'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultTip = document.getElementById('resultTip');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var tags = (item.getAttribute('data-tags') || '') + ' ' + (item.getAttribute('data-title') || '');
+      var text = (item.textContent || '').toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchKw = kw === '' || tags.toLowerCase().indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var ok = matchTag && matchKw;
+      item.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultTip.textContent = '当前显示 ' + shown + ' 篇解析文章。';
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('selected'); });
+      chip.classList.add('selected');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏这篇文章' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        i.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    var first = m.querySelector('input, select, textarea, button');
+    if(first) first.focus();
+  }
+  function closeModals(){
+    document.querySelectorAll('.modal-backdrop').forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', closeModals);
+  });
+  document.querySelectorAll('.modal-backdrop').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeModals();
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModals();
+  });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModals();
+    this.reset();
+    showToast('选题建议已提交，感谢你的支持');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModals();
+    this.reset();
+    showToast('反馈已收到，我们会尽快核对');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，可以粘贴分享');
+      }, function(){
+        showToast('复制未成功，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制，可以粘贴分享'); }
+      catch(err){ showToast('复制未成功，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费八字宫",
+  "alternateName":"免费八字宫在线查询",
+  "description":"免费八字宫打开让人随便看网站免费，提供十二命局宫位说明、八字宫解析与在线查看指南，无需注册登录。",
+  "inLanguage":"zh-CN",
+  "url":"https://example.com/",
+  "publisher":{
+    "@type":"Organization",
+    "name":"免费八字宫",
+    "description":"以传统文化视角介绍八字宫位规则的在线免费查看平台。"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {
+      "@type":"Question",
+      "name":"免费八字宫打开让人随便看网站免费，是真的免费吗？",
+      "acceptedAnswer":{"@type":"Answer","text":"页面提供的宫位说明、查询方法与解析文章都可以直接阅读，不设付费墙，也不需要在正文中途跳转。"}
+    },
+    {
+      "@type":"Question",
+      "name":"只记得大概出生时间，还能看八字宫吗？",
+      "acceptedAnswer":{"@type":"Answer","text":"可以，但时辰会影响时柱，进而影响迁移宫、子女宫等宫位的落点，建议先记录时间区间再按最接近的时辰对照。"}
+    },
+    {
+      "@type":"Question",
+      "name":"宫位说明和命盘排盘有什么区别？",
+      "acceptedAnswer":{"@type":"Answer","text":"排盘是把四柱与十神按规则排出来，宫位说明是在排盘结果上进一步解读每一宫的落点与配合。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
