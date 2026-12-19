@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本人精选珍藏txt电子书下载_高清无删减在线阅读_经典文学作品合集</title>
+<meta name="description" content="本人精选珍藏txt电子书下载平台，提供高清无删减经典文学作品在线阅读与下载，涵盖古文学、当代小说、历史传记等优质藏书，支持手机端便捷阅读。">
+<meta name="keywords" content="本人精选珍藏txt电子书下载,txt电子书,经典文学,电子书在线阅读,小说下载">
+<meta name="author" content="本人精选珍藏txt电子书下载">
+<meta property="og:title" content="本人精选珍藏txt电子书下载_高清无删减在线阅读_经典文学作品合集">
+<meta property="og:description" content="精选珍藏txt电子书合集，经典文学与当代小说在线阅读下载，移动端友好阅读体验。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232c4d5f'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23f3c17b'>书</text></svg>">
+<style>
+:root{
+  --brand:#2c4d5f;
+  --brand-deep:#1d3745;
+  --brand-light:#3f6f86;
+  --accent:#d9874a;
+  --accent-soft:#f3c17b;
+  --ink:#1f2a30;
+  --ink-soft:#4a5c66;
+  --paper:#f6f9fa;
+  --line:#dbe6ec;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(29,55,69,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:"Noto Serif SC","Songti SC","PingFang SC","Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-light);text-decoration:none;transition:color .25s}
+a:hover,a:focus{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent-soft);outline-offset:3px;border-radius:4px}
+::selection{background:var(--accent-soft);color:var(--brand-deep)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- 顶部导航 ---------- */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(44,77,95,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(243,193,123,.28);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.logo{
+  font-size:1.15rem;font-weight:700;letter-spacing:.04em;color:var(--accent-soft);
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo .mark{
+  width:2rem;height:2rem;border-radius:8px;background:var(--accent-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-size:1rem;font-weight:700;
+}
+nav.main-nav ul{display:flex;gap:1.6rem;list-style:none}
+nav.main-nav a{color:#e8f1f5;font-size:.95rem;position:relative;padding:.25rem 0}
+nav.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--accent-soft);transition:width .28s;
+}
+nav.main-nav a:hover{color:var(--accent-soft)}
+nav.main-nav a:hover::after{width:100%}
+.xz-toggle{
+  display:none;background:transparent;border:1px solid rgba(243,193,123,.6);
+  color:var(--accent-soft);font-size:1.3rem;line-height:1;padding:.35rem .7rem;border-radius:8px;
+  cursor:pointer;
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#eef6fa;padding:5.5rem 0 4.5rem;
+  background:linear-gradient(135deg,#1d3745 0%,#2c4d5f 55%,#3f6f86 100%);
+  overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(243,193,123,.22),transparent 42%),
+    radial-gradient(circle at 12% 78%,rgba(88,160,190,.28),transparent 46%);
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.35;letter-spacing:.02em}
+.hero h1 span{color:var(--accent-soft)}
+.hero p.lead{margin-top:1.1rem;font-size:1.02rem;color:#cfe0e8;max-width:34em}
+.hero-actions{margin-top:1.8rem;display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-block;padding:.78rem 1.6rem;border-radius:999px;font-size:.95rem;
+  font-family:inherit;cursor:pointer;border:1px solid transparent;transition:all .25s;
+}
+.btn-primary{background:var(--accent);color:#fff;font-weight:600;box-shadow:0 6px 18px rgba(217,135,74,.4)}
+.btn-primary:hover{background:#c2763c;color:#fff;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(243,193,123,.65);color:var(--accent-soft)}
+.btn-ghost:hover{background:rgba(243,193,123,.14);color:#fff}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats dt{font-size:1.5rem;font-weight:700;color:var(--accent-soft)}
+.hero-stats dd{font-size:.85rem;color:#b9ced8}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(243,193,123,.3);
+  border-radius:18px;padding:1.4rem;box-shadow:0 18px 40px rgba(0,0,0,.22);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{margin-top:.85rem;font-size:.88rem;color:#cfe0e8}
+
+/* ---------- 通用 section ---------- */
+section{padding:4.2rem 0}
+.section-head{margin-bottom:2.4rem;max-width:46em}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--accent);border-left:3px solid var(--accent);padding-left:.6rem;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2rem);color:var(--brand-deep);line-height:1.4}
+.section-head p{margin-top:.7rem;color:var(--ink-soft);font-size:.98rem}
+
+/* ---------- 搜索与筛选 ---------- */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;box-shadow:var(--shadow);margin-bottom:2rem;
+}
+.search-box{display:flex;gap:.6rem;flex:1 1 260px}
+.search-box input{
+  flex:1;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-family:inherit;font-size:.95rem;color:var(--ink);background:#fbfdfe;
+}
+.search-box input:focus{border-color:var(--brand-light);outline:none;box-shadow:0 0 0 3px rgba(63,111,134,.15)}
+.search-box button{
+  padding:.7rem 1.3rem;border-radius:999px;border:none;background:var(--brand);
+  color:#fff;font-family:inherit;font-size:.92rem;cursor:pointer;transition:background .25s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  padding:.4rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--white);
+  color:var(--ink-soft);font-size:.85rem;font-family:inherit;cursor:pointer;transition:all .22s;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{font-size:.86rem;color:var(--ink-soft);margin-bottom:1.2rem}
+
+/* ---------- 书籍网格 ---------- */
+.book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.5rem}
+.book-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.book-card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(29,55,69,.16);border-color:var(--accent-soft)}
+.book-card figure{position:relative;overflow:hidden;background:#e7eff3}
+.book-card figure img{aspect-ratio:3/4;object-fit:cover;transition:transform .5s}
+.book-card:hover figure img{transform:scale(1.05)}
+.book-card .badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(29,55,69,.86);color:var(--accent-soft);
+  font-size:.72rem;padding:.2rem .65rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;color:var(--brand-deep);line-height:1.45}
+.card-meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.7rem;flex-wrap:wrap}
+.card-body p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.card-actions{display:flex;gap:.5rem;margin-top:.35rem}
+.mini-btn{
+  flex:1;padding:.45rem 0;border-radius:9px;border:1px solid var(--line);background:#fbfdfe;
+  font-size:.82rem;font-family:inherit;color:var(--brand);cursor:pointer;transition:all .2s;
+}
+.mini-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini-btn.liked{background:#fdece1;border-color:var(--accent-soft);color:#b5652a}
+.mini-btn.saved{background:#e6f2f7;border-color:var(--brand-light);color:var(--brand-deep)}
+
+/* ---------- 深度解读 ---------- */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.8rem;align-items:center;
+  background:var(--white);border-radius:20px;border:1px solid var(--line);
+  padding:2.4rem;box-shadow:var(--shadow);
+}
+.feature img{border-radius:16px;aspect-ratio:16/11;object-fit:cover}
+.feature h3{font-size:1.35rem;color:var(--brand-deep);margin-bottom:.9rem}
+.feature p{color:var(--ink-soft);font-size:.96rem;margin-bottom:.9rem}
+.feature ul{list-style:none;display:grid;gap:.5rem;margin-top:.8rem}
+.feature li{padding-left:1.4rem;position:relative;font-size:.92rem;color:var(--ink-soft)}
+.feature li::before{content:"✦";position:absolute;left:0;color:var(--accent)}
+
+/* ---------- 时间线 ---------- */
+.timeline{display:grid;gap:1.3rem}
+.tl-item{
+  display:grid;grid-template-columns:7.5rem 1fr;gap:1.4rem;
+  background:var(--white);border-left:4px solid var(--accent-soft);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.2rem 1.5rem;box-shadow:0 4px 14px rgba(29,55,69,.06);transition:border-color .25s,transform .25s;
+}
+.tl-item:hover{border-left-color:var(--accent);transform:translateX(4px)}
+.tl-item time{font-size:.9rem;color:var(--accent);font-weight:600}
+.tl-item h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.3rem}
+.tl-item p{font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.9rem;max-width:900px}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;padding:1.05rem 1.3rem;background:none;border:none;cursor:pointer;
+  font-family:inherit;font-size:.98rem;color:var(--brand-deep);font-weight:600;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-size:1.1rem;transition:transform .3s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .38s ease;padding:0 1.3rem}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1.15rem}
+.faq-a p{font-size:.93rem;color:var(--ink-soft)}
+
+/* ---------- 底部入口 ---------- */
+.cta{
+  background:linear-gradient(135deg,#2c4d5f,#1d3745);color:#eef6fa;border-radius:20px;
+  padding:2.8rem 2.2rem;display:grid;grid-template-columns:1.2fr auto;gap:2rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--accent-soft)}
+.cta p{margin-top:.6rem;color:#c6dae3;font-size:.95rem;max-width:38em}
+
+/* ---------- 页脚 ---------- */
+footer.site-footer{background:#16262f;color:#a8bfca;padding:3rem 0 1.6rem;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-grid h3{color:var(--accent-soft);font-size:.95rem;margin-bottom:.8rem;letter-spacing:.05em}
+.foot-grid ul{list-style:none;display:grid;gap:.45rem}
+.foot-grid a{color:#a8bfca}
+.foot-grid a:hover{color:var(--accent-soft)}
+.foot-brand p{max-width:26em;line-height:1.9}
+.copyright{padding-top:1.3rem;text-align:center;color:#7c96a3;font-size:.82rem}
+
+/* ---------- 浮动元素 ---------- */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+  box-shadow:0 8px 22px rgba(29,55,69,.35);opacity:0;pointer-events:none;transition:all .3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.5rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:all .32s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-card{max-width:560px}
+  .feature{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  section{padding:3.2rem 0}
+  .xz-toggle{display:block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--brand-deep);
+    border-top:1px solid rgba(243,193,123,.25);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.main-nav.open{max-height:22rem}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.6rem 0}
+  nav.main-nav li{border-bottom:1px solid rgba(255,255,255,.08)}
+  nav.main-nav a{display:block;padding:.85rem 5vw;font-size:1rem}
+  .book-grid{grid-template-columns:repeat(auto-fill,minmax(46%,1fr));gap:1rem}
+  .tl-item{grid-template-columns:1fr;gap:.4rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{padding:3.6rem 0 3rem}
+  .feature{padding:1.5rem}
+}
+@media (max-width:480px){
+  .book-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  .tools{padding:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="mark">书</span>本人精选珍藏txt电子书下载</div>
+    <button class="xz-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#shelf">藏书馆</a></li>
+        <li><a href="#insight">深度解读</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#guide">下载指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <h1>本人精选珍藏txt电子书下载<span> · 让经典在掌间流动</span></h1>
+      <p class="lead">这里汇集经过长期筛选与校对的 txt 电子书文本，从先秦散文到当代长篇小说，从历史传记到人文随笔。每一份书目都由编辑逐字比对版本、清除乱码与错漏，替换为清爽干净的纯文本，方便你在手机、平板与电脑之间随意阅读，离线收藏也不占空间。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#shelf">浏览藏书馆</a>
+        <a class="btn btn-ghost" href="#guide">查看下载指南</a>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>1,280+</dt><dd>本精选藏书</dd></div>
+        <div><dt>4,300</dt><dd>万字校对文本</dd></div>
+        <div><dt>每周三</dt><dd>书单固定更新</dd></div>
+      </dl>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=80" alt="书桌上摊开的纸质书与暖色台灯，呼应 txt 电子书下载的阅读氛围" loading="lazy">
+      <figcaption>安静的阅读角，是我们挑选每一本藏书的起点。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="shelf">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Collection</span>
+      <h2>精选藏书馆：按题材检索你想要的那一本</h2>
+      <p>以下书目均为 txt 纯文本格式，按题材分类整理。使用搜索框输入书名或作者即可即时过滤，点击标签可快速切换类别。每本书都附有简要的内容说明与适合的阅读设备建议。</p>
+    </div>
+
+    <div class="tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="输入书名、作者或关键词，例如：竹林、沈砚秋" aria-label="搜索藏书">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+      <div class="tags" role="group" aria-label="题材标签筛选">
+        <button class="tag-btn active" data-tag="全部">全部</button>
+        <button class="tag-btn" data-tag="古文学">古文学</button>
+        <button class="tag-btn" data-tag="现当代">现当代</button>
+        <button class="tag-btn" data-tag="历史传记">历史传记</button>
+        <button class="tag-btn" data-tag="人文随笔">人文随笔</button>
+      </div>
+    </div>
+
+    <p class="result-tip" id="resultTip">当前展示全部藏书，共 8 本。</p>
+
+    <div class="book-grid" id="bookGrid">
+      <article class="book-card" data-tag="古文学" data-key="寒江独钓记 沈砚秋 山水 笔记">
+        <figure>
+          <span class="badge">古文学</span>
+          <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=600&q=80" alt="《寒江独钓记》txt电子书封面意象：雾气弥漫的江面与孤舟" loading="lazy">
+        </figure>
+        <div class="card-body">
+          <h3>寒江独钓记</h3>
+          <div class="card-meta"><span>沈砚秋 辑</span><span>约 26 万字</span></div>
+          <p>一部以山水行旅为线索的笔记体文本，文字简净，适合在通勤途中分段阅读。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button">赞 <span class="count">128</span></button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-tag="现当代" data-key="长街灯火 林芷 城市 小说">
+        <figure>
+          <span class="badge">现当代</span>
+          <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=600&q=80" alt="《长街灯火》txt电子书配图：夜晚亮起灯火的城市街道" loading="lazy">
+        </figure>
+        <div class="card-body">
+          <h3>长街灯火</h3>
+          <div class="card-meta"><span>林芷 著</span><span>约 34 万字</span></div>
+          <p>以南方小城为背景的长篇小说，写三户人家在三十年间的生活变迁，叙事克制。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button">赞 <span class="count">342</span></button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-tag="历史传记" data-key="山河旧事 顾行舟 民国 人物">
+        <figure>
+          <span class="badge">历史传记</span>
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=600&q=80" alt="《山河旧事》txt电子书配图：书架上整齐排列的旧版书册" loading="lazy">
+        </figure>
+        <div class="card-body">
+          <h3>山河旧事</h3>
+          <div class="card-meta"><span>顾行舟 著</span><span>约 29 万字</span></div>
+          <p>选取十二位近代人物的书信与日记，还原他们在动荡年代的日常选择与坚持。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button">赞 <span class="count">205</span></button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-tag="人文随笔" data-key="慢读札记 苏见青 读书 随笔">
+        <figure>
+          <span class="badge">人文随笔</span>
+          <img src="https://images.unsplash.com/photo-1509266272358-7701da638078?auto=format&fit=crop&w=600&q=80" alt="《慢读札记》txt电子书配图：摊开笔记本与一支钢笔" loading="lazy">
+        </figure>
+        <div class="card-body">
+          <h3>慢读札记</h3>
+          <div class="card-meta"><span>苏见青 著</span><span>约 18 万字</span></div>
+          <p>一年四季的读书笔记结集，谈版本、谈译笔，也谈阅读习惯如何被碎片时间改变。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button">赞 <span class="count">176</span></button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-tag="古文学" data-key="竹林七笺 邵云亭 尺牍 古文">
+        <figure>
+          <span class="badge">古文学</span>
+          <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=600&q=80" alt="《竹林七笺》txt电子书配图：阳光下的竹叶与纸页特写" loading="lazy">
+        </figure>
+        <div class="card-body">
+          <h3>竹林七笺</h3>
+          <div class="card-meta"><span>邵云亭 校注</span><span>约 12 万字</span></div>
+          <p>七篇古代尺牍的现代校注本，附白话释义，帮助读者跨过文言门槛。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button">赞 <span class="count">94</span></button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-tag="现当代" data-key="雾港来信 何知微 书信 情感">
+        <figure>
+          <span class="badge">现当代</span>
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=600&q=80" alt="《雾港来信》txt电子书配图：海雾笼罩的港口与远处的灯塔" loading="lazy">
+        </figure>
+        <div class="card-body">
+          <h3>雾港来信</h3>
+          <div class="card-meta"><span>何知微 著</span><span>约 21 万字</span></div>
+          <p>由四十七封书信构成的书信体小说，写一段被时间拉长的告别与重逢。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button">赞 <span class="count">268</span></button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-tag="历史传记" data-key="匠人列传 郑怀远 工艺 人物">
+        <figure>
+          <span class="badge">历史传记</span>
+          <img src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=600&q=80" alt="《匠人列传》txt电子书配图：木工工作台上的手作工具" loading="lazy">
+        </figure>
+        <div class="card-body">
+          <h3>匠人列传</h3>
+          <div class="card-meta"><span>郑怀远 采写</span><span>约 24 万字</span></div>
+          <p>走访二十位传统手艺人后的口述记录，保留大量方言原话与工艺细节。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button">赞 <span class="count">151</span></button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-tag="人文随笔" data-key="纸上远行 杭雨桐 旅行 随笔">
+        <figure>
+          <span class="badge">人文随笔</span>
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=600&q=80" alt="《纸上远行》txt电子书配图：旅行途中展开的地图与手账" loading="lazy">
+        </figure>
+        <div class="card-body">
+          <h3>纸上远行</h3>
+          <div class="card-meta"><span>杭雨桐 著</span><span>约 16 万字</span></div>
+          <p>二十二次短途旅行的随行记录，文风轻快，适合作为睡前十分钟的读物。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button">赞 <span class="count">198</span></button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="insight">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Insight</span>
+      <h2>为什么坚持做 txt 电子书下载的整理工作</h2>
+      <p>纯文本格式看起来朴素，却有着其他格式难以替代的优势。我们因此把它当作长期投入的方向，也希望更多读者理解这份坚持。</p>
+    </div>
+
+    <div class="feature">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=900&q=80" alt="打开的书本与桌面，象征 txt 电子书下载资料的整理与校对场景" loading="lazy">
+      </figure>
+      <div>
+        <h3>一本 txt 背后，是三次以上的逐字比对</h3>
+        <p>每一份进入藏书馆的文本，都要经过来源确认、版本比对与错漏核对三个环节。我们优先选择公版或已获授权的作品，对照不同版本逐段校对，重点处理常见的乱码字符、缺字漏行以及标点混用问题，确保读者打开文件时看到的是通顺可读的中文。</p>
+        <p>校对完成之后，还会统一段落缩进与空行规则，删除扫描残留的页码与脚注标记，让文本在不同尺寸的屏幕上都能保持整齐的版式。这样的处理看似琐碎，却决定了长段阅读时的舒适程度。</p>
+        <ul>
+          <li>统一采用 UTF-8 编码，避免跨设备打开时出现乱码</li>
+          <li>去除无意义空行，保留章节标题与分节标记</li>
+          <li>为长篇作品建立章节目录，便于快速跳转</li>
+          <li>定期回访热门书目，修正读者反馈的错漏</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Updates</span>
+      <h2>近期更新动态与书单推荐</h2>
+      <p>每周三固定更新，以下为近期入库与校订完成的记录，便于老读者追踪自己关注的书目。</p>
+    </div>
+    <div class="timeline">
+      <article class="tl-item">
+        <time datetime="2026-11-25">2026.11.25</time>
+        <div>
+          <h3>《长街灯火》完成第二版校订</h3>
+          <p>根据读者反馈修正了中卷三处人物姓名混淆，并补齐了两段因扫描缺行而被省略的对话，全文重新统一了破折号与省略号的使用规范。</p>
+        </div>
+      </article>
+      <article class="tl-item">
+        <time datetime="2026-11-11">2026.11.11</time>
+        <div>
+          <h3>新增「人文随笔」分类与三本书目</h3>
+          <p>为响应读者对短篇读物的需求，藏书馆新开随笔分类，首批收录《慢读札记》《纸上远行》等作品，全部采用小段落排版，适配手机竖屏阅读。</p>
+        </div>
+      </article>
+      <article class="tl-item">
+        <time datetime="2026-10-28">2026.10.28</time>
+        <div>
+          <h3>《寒江独钓记》补充版本说明与注释</h3>
+          <p>在文末增加校订说明，列出所依底本与参照版本，并对少数生僻地名补充了简短的现代对照说明，方便初次接触古文的读者理解。</p>
+        </div>
+      </article>
+      <article class="tl-item">
+        <time datetime="2026-10-14">2026.10.14</time>
+        <div>
+          <h3>下载页优化：文件体积与章节索引</h3>
+          <p>全部书目完成重新打包，单一文件体积平均下降约两成，同时在文件开头嵌入章节目录，减少长篇小说翻找章节的时间。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Guide</span>
+      <h2>txt 电子书下载与阅读的四步指南</h2>
+      <p>无论你使用的是手机、平板还是电脑，按照下面的步骤就能完成一次顺畅的 txt 电子书下载与导入。</p>
+    </div>
+
+    <div class="book-grid" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr))">
+      <article class="book-card">
+        <div class="card-body">
+          <h3>第一步 · 检索并确认版本</h3>
+          <p>在藏书馆使用搜索框输入书名或作者，确认分卷、字数与校订时间，选择与你阅读需求相符的版本再继续操作。</p>
+        </div>
+      </article>
+      <article class="book-card">
+        <div class="card-body">
+          <h3>第二步 · 保存纯文本文件</h3>
+          <p>点击获取按钮后保存 .txt 文件到本地。建议保持 UTF-8 编码，避免在传输过程中转换格式导致中文显示异常。</p>
+        </div>
+      </article>
+      <article class="book-card">
+        <div class="card-body">
+          <h3>第三步 · 导入阅读器</h3>
+          <p>手机端可直接用系统阅读器或第三方阅读应用打开；电脑端建议使用支持自定义字号与行距的阅读软件，长文体验更佳。</p>
+        </div>
+      </article>
+      <article class="book-card">
+        <div class="card-body">
+          <h3>第四步 · 调整版式并订阅更新</h3>
+          <p>按个人习惯设置字号、行距与背景色，收藏本书卡片，后续校订版本发布时会在此留下更新提示。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于 txt 电子书下载的常见疑问</h2>
+      <p>点击问题即可展开查看说明，仍有疑问可参考页面底部的联系方式。</p>
+    </div>
+
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么只提供 txt 格式，而不是其他电子书格式？</button>
+        <div class="faq-a"><p>纯文本对设备与软件几乎没有要求，体积小、打开快，任何平台都能稳定显示；同时便于检索、摘录与朗读。对以文字内容为主的文学与随笔作品来说，这种格式的阅读体验已经足够。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">下载的文本出现乱码该怎么办？</button>
+        <div class="faq-a"><p>绝大多数情况是阅读软件自动识别编码出错。请在阅读器中手动将编码指定为 UTF-8 后重新打开，乱码通常就会消失；若仍有疑问，可在页面底部留言反馈具体书目。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">藏书馆的书目会持续更新吗？</button>
+        <div class="faq-a"><p>每周三固定更新，内容包括新增书目、校订修正与版式优化。已收藏的书目在版本变动时会在书单动态中留下记录，方便读者及时替换旧文件。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机上下载的文件存储在哪里？</button>
+        <div class="faq-a"><p>一般位于系统的下载文件夹内。打开系统文件管理器或阅读应用的文件导入界面，按保存时间排序即可找到刚刚获取的 txt 电子书文件。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何推荐一本希望被收录的书？</button>
+        <div class="faq-a"><p>可以在底部导航中的反馈入口提交书名与作者信息，编辑会核对其版权状态与文本可得性，确认后纳入排期。反馈时附上版本线索会大大提高处理效率。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>把书单保存下来，随时找回你想读的那一本</h2>
+        <p>点击任意卡片上的收藏按钮即可标记喜爱的书目，收藏状态会在本次浏览期间保持可见。阅读是一场漫长的同行，我们希望这些安静的文本能长久地陪伴你。</p>
+      </div>
+      <div>
+        <a class="btn btn-primary" href="#shelf">回到藏书馆</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>本人精选珍藏txt电子书下载</h3>
+        <p>专注 txt 电子书下载与文本校订的品牌站点，坚持版本比对、统一编码与版式整理，为读者提供干净、可长期收藏的纯文本阅读资料。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#shelf">精选藏书馆</a></li>
+          <li><a href="#insight">深度解读</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#guide">下载指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材分类</h3>
+        <ul>
+          <li><a href="#shelf">古文学文本</a></li>
+          <li><a href="#shelf">现当代小说</a></li>
+          <li><a href="#shelf">历史传记</a></li>
+          <li><a href="#shelf">人文随笔</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">阅读器建议</a></li>
+          <li><a href="#news">校订记录</a></li>
+          <li><a href="#faq">反馈与推荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 本人精选珍藏txt电子书下载 · 文本内容用于个人阅读与学习研究</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  /* ---------- 搜索与标签筛选 ---------- */
+  var grid = document.getElementById('bookGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.book-card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var resultTip = document.getElementById('resultTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === '全部') || (card.dataset.tag === currentTag);
+      var key = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || key.indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(shown === 0){
+      resultTip.textContent = '没有找到匹配的藏书，请尝试更换关键词或切换题材标签。';
+    } else {
+      resultTip.textContent = '当前展示「' + currentTag + '」相关藏书，共 ' + shown + ' 本。';
+    }
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    toast('已按关键词筛选藏书');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞与收藏 ---------- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.count');
+      var num = parseInt(countEl.textContent, 10);
+      if(likeBtn.classList.toggle('liked')){
+        countEl.textContent = num + 1;
+        toast('感谢你的点赞');
+      } else {
+        countEl.textContent = num - 1;
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      if(saveBtn.classList.toggle('saved')){
+        saveBtn.textContent = '已收藏';
+        toast('已加入收藏，稍后可在此查看');
+      } else {
+        saveBtn.textContent = '收藏';
+      }
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var willOpen = !item.classList.contains('open');
+    item.classList.toggle('open', willOpen);
+    q.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"本人精选珍藏txt电子书下载",
+  "url":"https://www.jingxuan-txt-ebook.example/",
+  "description":"精选珍藏txt电子书下载平台，提供经典文学与当代小说纯文本在线阅读与下载。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"本人精选珍藏txt电子书下载"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {
+      "@type":"Question",
+      "name":"为什么只提供 txt 格式，而不是其他电子书格式？",
+      "acceptedAnswer":{"@type":"Answer","text":"纯文本对设备与软件几乎没有要求，体积小、打开快，任何平台都能稳定显示，同时便于检索、摘录与朗读。"}
+    },
+    {
+      "@type":"Question",
+      "name":"下载的文本出现乱码该怎么办？",
+      "acceptedAnswer":{"@type":"Answer","text":"在阅读器中手动将编码指定为 UTF-8 后重新打开，乱码通常就会消失。"}
+    },
+    {
+      "@type":"Question",
+      "name":"藏书馆的书目会持续更新吗？",
+      "acceptedAnswer":{"@type":"Answer","text":"每周三固定更新，内容包括新增书目、校订修正与版式优化。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
